@@ -113,10 +113,10 @@ button:focus-visible {
   flex-shrink: 0;
 }
 .brand-medal img {
-  width: 96px;
+  width: 46.45px;
   max-width: none;
   height: auto;
-  margin-left: -25px;
+  margin-left: -0.67px;
 }
 .brand-name {
   font-family: var(--font-serif);
@@ -220,7 +220,7 @@ button:focus-visible {
   .header-inner { gap: var(--gutter-lg); }
   .brand { gap: var(--gutter-md); }
   .brand-medal { width: 62px; height: 64px; }
-  .brand-medal img { width: 136px; margin-left: -36px; }
+  .brand-medal img { width: 65.81px; margin-left: -1.53px; }
   .brand-name { font-size: 24px; line-height: 32px; }
 
   .header-right { gap: var(--gutter-xl); }
@@ -595,7 +595,7 @@ button:focus-visible {
   font-weight: 600;
   font-size: 22px;
   line-height: 30px;
-  color: var(--gold-rule);
+  color: #8C6824;
 }
 .vishay-cell-title {
   font-family: var(--font-serif);
@@ -763,7 +763,7 @@ button:focus-visible {
   .header-inner { gap: 4px; }
   .brand { gap: 6px; }
   .brand-medal { width: 40px; height: 41px; }
-  .brand-medal img { width: 87px; margin-left: -23px; }
+  .brand-medal img { width: 42.1px; margin-left: -0.95px; }
   .brand-name { font-size: 16px; }
   .header-right { gap: 0; }
   .lang-switch { gap: 2px; }
@@ -807,7 +807,7 @@ button:focus-visible {
   font-weight: 600;
   font-size: 22px;
   line-height: 30px;
-  color: var(--gold-rule);
+  color: #8C6824;
 }
 .audience-text {
   min-width: 0;
@@ -1056,7 +1056,7 @@ button:focus-visible {
   .footer-top { gap: var(--gutter-md); }
   .footer-brand { gap: var(--gutter-md); }
   .footer-medal { width: 62px; height: 64px; }
-  .footer-medal img { width: 136px; margin-left: -36px; }
+  .footer-medal img { width: 65.81px; margin-left: -1.53px; }
   .footer-name { font-size: 24px; line-height: 32px; }
   .footer-tagline { font-size: 18px; line-height: 26px; }
   .footer-rule { margin: var(--gutter-xl) 0; }
@@ -1112,3 +1112,25 @@ html[lang="en"] .footer-name .brand-word { white-space: nowrap; }
 
 /* 3. Language switch: "मराठी" and "English" sit on the same baseline */
 html[lang="en"] .lang-switch { align-items: baseline; }
+
+/* ---------- Skip link (visible only when focused from the keyboard) ---------- */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 12px 16px;
+  background: var(--primary);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+
+/* English header, narrow desktop: tighter menu gaps so the right margin equals the left */
+@media (min-width: 1024px) and (max-width: 1099.98px) {
+  html[lang="en"] .main-nav { gap: 20px; }
+  html[lang="en"] .header-right { gap: 24px; }
+}
