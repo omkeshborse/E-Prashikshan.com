@@ -1,0 +1,10 @@
+# Design source files (kept on this computer only)
+design/
+design.zip
+
+# System files
+.DS_Store
+
+# Environment files
+.env
+.env.*
