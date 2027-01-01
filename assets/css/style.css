@@ -1134,3 +1134,57 @@ html[lang="en"] .lang-switch { align-items: baseline; }
   html[lang="en"] .main-nav { gap: 20px; }
   html[lang="en"] .header-right { gap: 24px; }
 }
+
+/* ---------- उपक्रम (initiative, below the hero) ---------- */
+.initiative {
+  background: var(--surface);
+  border-top: 1px solid var(--outline);
+  padding: 56px 0;
+}
+.initiative-slogan {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-sm, 8px);
+  padding-top: var(--gutter-sm, 8px);
+}
+.initiative-slogan .section-rule { margin-bottom: var(--gutter-sm, 8px); }
+.initiative-slogan p {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 32px;
+  color: var(--primary);
+  text-wrap: balance;
+}
+@media (min-width: 1024px) {
+  .initiative { padding: var(--section) 0; }
+  .initiative-slogan p { font-size: 24px; line-height: 36px; }
+}
+
+/* विषय: line below the YouTube button */
+.vishay-more {
+  margin-top: var(--gutter-md);
+  font-size: 17px;
+  line-height: 28px;
+  color: var(--on-surface);
+}
+@media (min-width: 1024px) {
+  .vishay-more { font-size: 18px; line-height: 31px; }
+}
+
+/* मोबाईल ॲप: text below the large logo */
+.app-logo {
+  flex-direction: column;
+  gap: var(--gutter-md);
+}
+.app-tagline {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 30px;
+  color: var(--primary);
+  text-align: center;
+}
+@media (min-width: 1024px) {
+  .app-tagline { font-size: 28px; line-height: 36px; }
+}

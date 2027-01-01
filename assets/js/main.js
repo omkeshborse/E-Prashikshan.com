@@ -45,7 +45,7 @@
   var links = document.querySelectorAll('[data-lang-link]');
   if (!links.length) return;
 
-  var ids = ['upakram', 'vishay', 'mobile-app', 'app-konasathi', 'nirmate', 'sampark'];
+  var ids = ['upakram', 'mls', 'vishay', 'mobile-app', 'app-konasathi', 'nirmate', 'sampark'];
   var header = document.querySelector('.site-header');
   var bases = [];
   for (var i = 0; i < links.length; i++) {
@@ -61,6 +61,11 @@
       var r = el && el.getBoundingClientRect();
       if (r && r.top < window.innerHeight && r.bottom > line) return hash;
     }
+    // At the very bottom of the page, the last section is the one in view.
+    var doc = document.documentElement;
+    var last = document.getElementById(ids[ids.length - 1]);
+    if (last && window.scrollY > 0 && window.innerHeight + window.scrollY >= doc.scrollHeight - 2 &&
+        last.getBoundingClientRect().top < window.innerHeight) return ids[ids.length - 1];
     // Otherwise the last section whose top has passed under the header.
     var found = '';
     for (var j = 0; j < ids.length; j++) {
