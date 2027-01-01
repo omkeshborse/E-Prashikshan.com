@@ -1091,15 +1091,15 @@ html[lang="en"] [lang="mr"] {
 /* ---------- English page design fixes ---------- */
 /* 1. Hero navy panel (desktop): one equal figure size, equal space above and below every row */
 @media (min-width: 1024px) {
-  html[lang="en"] .hero-stats {
+  .hero-stats {
     display: flex;
     flex-direction: column;
     justify-content: center;
   }
-  html[lang="en"] .stat { padding: 32px 0; }
+  .stat { padding: 32px 0; }
   html[lang="en"] .stat-figure,
   html[lang="en"] .stat-figure-words {
-    font-size: clamp(40px, 3.34vw, 48px);
+    font-size: clamp(34px, calc(4.5vw - 10.4px), 48px);
     line-height: 1.2;
   }
 }
@@ -1187,4 +1187,42 @@ html[lang="en"] .lang-switch { align-items: baseline; }
 }
 @media (min-width: 1024px) {
   .app-tagline { font-size: 28px; line-height: 36px; }
+}
+
+/* Hero credit: a little more room after the colon */
+.hero-credit-name { margin-left: 0.3em; }
+
+/* उपक्रम: email line for sending study material */
+.initiative-email a {
+  font-family: "Noto Sans", var(--font-sans);
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+.initiative-email a:hover { color: var(--primary-hover); }
+
+/* संपर्क: line between the heading and the button */
+.sampark-text {
+  max-width: 760px;
+  font-size: 18px;
+  line-height: 30px;
+  color: var(--on-surface);
+  text-wrap: pretty;
+}
+@media (min-width: 1024px) {
+  .sampark-text { font-size: 20px; line-height: 34px; }
+}
+
+/* Hero: one equal large size for all three panel rows on phones and tablets */
+@media (max-width: 1023.98px) {
+  .stat-figure,
+  .stat-figure-words { font-size: 36px; line-height: 44px; }
+}
+/* English hero heading: keep "semi-government" whole; slightly smaller on phones */
+.nowrap { white-space: nowrap; }
+@media (max-width: 1023.98px) {
+  html[lang="en"] .stat-figure,
+  html[lang="en"] .stat-figure-words { font-size: clamp(30px, calc(10.9vw - 4.4px), 36px); line-height: 1.2; }
+  html[lang="en"] .hero-title { font-size: clamp(30px, calc(30px + (100vw - 390px) * 0.03), 44px); }
 }
